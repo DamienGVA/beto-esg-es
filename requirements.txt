@@ -1,0 +1,17 @@
+transformers>=4.42.0
+datasets>=2.20.0
+accelerate>=0.33.0
+torch>=2.3.0
+sentencepiece
+protobuf
+numpy
+pandas
+tqdm
+pyyaml
+scikit-learn
+# Optional for PDF parsing later:
+pymupdf
+pdfminer.six
+langid
+# Optional experiment tracking:
+wandb
